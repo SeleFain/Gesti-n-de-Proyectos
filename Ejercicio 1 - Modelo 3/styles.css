@@ -4,6 +4,10 @@ body{
     background-size: cover;
     background-attachment: fixed;
 }
+.articulo1{
+    padding: 30px 50px;
+    
+}
 article{
     max-width: 600px;
     margin: 40px auto;
@@ -13,9 +17,21 @@ article{
 h1{
     color: #a855f1;
     font-family: "Open Sans", sans-serif;
+    font-weight: bolder;
+    text-align: center;
+}
+small{
+    font-family: Arial;
+    font-size: 20px;
+}
+p{
+    font-family: 'Times New Roman';
+    font-size: 30px;
+    text-align: left;
 }
 a{
     color: #3fa2e5;
     text-decoration: none;
     font-weight: bold;
+    font-size: 25px;
 }
